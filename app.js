@@ -1,1 +1,3 @@
-function saludar() { return 'Hola'; }
+function saludar(nombre) {
+  return "Hola " + nombre;
+}
